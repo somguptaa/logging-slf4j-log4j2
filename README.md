@@ -13,8 +13,8 @@ This project demonstrates how to integrate **SLF4J** with **Log4j2** and configu
 
 ## Prerequisites
 
-- Java 8+
-- Maven or Gradle
+- Java 21
+- Maven
 
 ## Dependencies
 
